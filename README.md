@@ -1,3 +1,5 @@
+https://github.com/user-attachments/assets/1a22b2dd-58ae-487a-a420-25029ceee304
+
 # Precision Value Slider
 
 Hover the mouse over a number field and hold "Middle Mouse". A vertical precision ladder appears at the cursor. The slider only adds or subtracts the selected step.
