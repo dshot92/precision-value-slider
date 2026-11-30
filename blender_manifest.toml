@@ -24,3 +24,11 @@ website = "https://github.com/dshot92/precision-value-slider"
 
 # Optional: required by some licenses.
 copyright = ["2026 Daniele Stochino"]
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    "/.git/",
+    "/*.zip",
+    "/images/",
+]
